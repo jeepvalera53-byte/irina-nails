@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ирина — Наращивание ногтей</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --main-color: #f8c8dc;
+      --accent-color: #b03060;
+      --bg-light: #fff7f9;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: var(--bg-light);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--main-color), #fddde6);
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--accent-color);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5em;
+      margin-bottom: 15px;
+    }
+
+    header img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid white;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    header img:hover {
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 30px 20px;
+      max-width: 900px;
+      margin: auto;
+      animation: fadeInUp 1s ease-in-out;
+    }
+
+    section h2 {
+      font-family: 'Playfair Display', serif;
+      color: var(--accent-color);
+      font-size: 1.8em;
+      margin-bottom: 15px;
+    }
+
+    .contacts a {
+      display: inline-block;
+      margin: 8px 10px;
+      text-decoration: none;
+      color: white;
+      background-color: var(--accent-color);
+      padding: 12px 20px;
+      border-radius: 25px;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    .contacts a:hover {
+      background-color: #8b234c;
+      transform: translateY(-3px);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ирина — Наращивание ногтей</h1>
+    <img src="photo.jpg" alt="Фото мастера">
+  </header>
+
+  <section>
+    <h2>Обо мне</h2>
+    <p>Здравствуйте! Меня зовут Ирина. Более 15 лет занимаюсь наращиванием и дизайном ногтей.
+       Выполняю <strong>маникюр</strong>, <strong>педикюр</strong> и <strong>наращивание ногтей</strong> любой сложности.
+       Мои клиенты ценят аккуратность, долговечность и индивидуальный подход к каждой работе.</p>
+  </section>
+
+  <section class="contacts">
+    <h2>Контакты</h2>
+    <a href="tel:+79991234567">📞 Позвонить</a>
+    <a href="https://wa.me/79991234567" target="_blank">💬 WhatsApp</a>
+    <a href="https://instagram.com/username" target="_blank">📷 Instagram</a>
+  </section>
+</body>
+</html>
